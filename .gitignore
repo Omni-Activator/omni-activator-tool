@@ -1,0 +1,17 @@
+# .NET build outputs (all projects, including source/Installer WiX bin/obj)
+bin/
+obj/
+
+# Publish staging output
+/publish/
+
+# Packaged installer output
+/dist/
+/artifacts/
+
+# WiX intermediate output if produced outside bin/obj
+*.wixpdb
+
+cache/
+downloads/
+tools/
