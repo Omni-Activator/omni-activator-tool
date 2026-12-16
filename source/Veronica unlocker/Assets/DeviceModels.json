@@ -1,0 +1,726 @@
+﻿{
+    "iPod9,1":  {
+                    "name":  "iPod touch (gen 7)",
+                    "family":  "iPod"
+                },
+    "iPod7,1":  {
+                    "name":  "iPod touch (gen 6)",
+                    "family":  "iPod"
+                },
+    "iPod5,1":  {
+                    "name":  "iPod touch (gen 5)",
+                    "family":  "iPod"
+                },
+    "iPod4,1":  {
+                    "name":  "iPod touch (gen 4)",
+                    "family":  "iPod"
+                },
+    "iPod3,1":  {
+                    "name":  "iPod touch (gen 3)",
+                    "family":  "iPod"
+                },
+    "iPod2,1":  {
+                    "name":  "iPod touch (gen 2)",
+                    "family":  "iPod"
+                },
+    "iPod1,1":  {
+                    "name":  "iPod touch (gen 1)",
+                    "family":  "iPod"
+                },
+    "iPhone19,4":  {
+                       "name":  "iPhone Duo",
+                       "family":  "iPhone"
+                   },
+    "iPhone19,3":  {
+                       "name":  "iPhone 18 Pro Max",
+                       "family":  "iPhone"
+                   },
+    "iPhone19,7":  {
+                       "name":  "iPhone 18 Pro Max",
+                       "family":  "iPhone"
+                   },
+    "iPhone19,2":  {
+                       "name":  "iPhone 18 Pro",
+                       "family":  "iPhone"
+                   },
+    "iPhone18,5":  {
+                       "name":  "iPhone 17e",
+                       "family":  "iPhone"
+                   },
+    "iPhone18,4":  {
+                       "name":  "iPhone Air",
+                       "family":  "iPhone"
+                   },
+    "iPhone18,2":  {
+                       "name":  "iPhone 17 Pro Max",
+                       "family":  "iPhone"
+                   },
+    "iPhone18,1":  {
+                       "name":  "iPhone 17 Pro",
+                       "family":  "iPhone"
+                   },
+    "iPhone18,3":  {
+                       "name":  "iPhone 17",
+                       "family":  "iPhone"
+                   },
+    "iPhone17,5":  {
+                       "name":  "iPhone 16e",
+                       "family":  "iPhone"
+                   },
+    "iPhone17,2":  {
+                       "name":  "iPhone 16 Pro Max",
+                       "family":  "iPhone"
+                   },
+    "iPhone17,1":  {
+                       "name":  "iPhone 16 Pro",
+                       "family":  "iPhone"
+                   },
+    "iPhone17,4":  {
+                       "name":  "iPhone 16 Plus",
+                       "family":  "iPhone"
+                   },
+    "iPhone17,3":  {
+                       "name":  "iPhone 16",
+                       "family":  "iPhone"
+                   },
+    "iPhone16,2":  {
+                       "name":  "iPhone 15 Pro Max",
+                       "family":  "iPhone"
+                   },
+    "iPhone16,1":  {
+                       "name":  "iPhone 15 Pro",
+                       "family":  "iPhone"
+                   },
+    "iPhone15,5":  {
+                       "name":  "iPhone 15 Plus",
+                       "family":  "iPhone"
+                   },
+    "iPhone15,4":  {
+                       "name":  "iPhone 15",
+                       "family":  "iPhone"
+                   },
+    "iPhone15,3":  {
+                       "name":  "iPhone 14 Pro Max",
+                       "family":  "iPhone"
+                   },
+    "iPhone15,2":  {
+                       "name":  "iPhone 14 Pro",
+                       "family":  "iPhone"
+                   },
+    "iPhone14,8":  {
+                       "name":  "iPhone 14 Plus",
+                       "family":  "iPhone"
+                   },
+    "iPhone14,7":  {
+                       "name":  "iPhone 14",
+                       "family":  "iPhone"
+                   },
+    "iPhone14,6":  {
+                       "name":  "iPhone SE (gen 3)",
+                       "family":  "iPhone"
+                   },
+    "iPhone14,5":  {
+                       "name":  "iPhone 13",
+                       "family":  "iPhone"
+                   },
+    "iPhone14,4":  {
+                       "name":  "iPhone 13 mini",
+                       "family":  "iPhone"
+                   },
+    "iPhone14,3":  {
+                       "name":  "iPhone 13 Pro Max",
+                       "family":  "iPhone"
+                   },
+    "iPhone14,2":  {
+                       "name":  "iPhone 13 Pro",
+                       "family":  "iPhone"
+                   },
+    "iPhone13,4":  {
+                       "name":  "iPhone 12 Pro Max",
+                       "family":  "iPhone"
+                   },
+    "iPhone13,3":  {
+                       "name":  "iPhone 12 Pro",
+                       "family":  "iPhone"
+                   },
+    "iPhone13,2":  {
+                       "name":  "iPhone 12",
+                       "family":  "iPhone"
+                   },
+    "iPhone13,1":  {
+                       "name":  "iPhone 12 mini",
+                       "family":  "iPhone"
+                   },
+    "iPhone12,8":  {
+                       "name":  "iPhone SE (gen 2)",
+                       "family":  "iPhone"
+                   },
+    "iPhone12,5":  {
+                       "name":  "iPhone 11 Pro Max",
+                       "family":  "iPhone"
+                   },
+    "iPhone12,3":  {
+                       "name":  "iPhone 11 Pro",
+                       "family":  "iPhone"
+                   },
+    "iPhone12,1":  {
+                       "name":  "iPhone 11",
+                       "family":  "iPhone"
+                   },
+    "iPhone11,6":  {
+                       "name":  "iPhone XS Max",
+                       "family":  "iPhone"
+                   },
+    "iPhone11,4":  {
+                       "name":  "iPhone XS Max",
+                       "family":  "iPhone"
+                   },
+    "iPhone11,2":  {
+                       "name":  "iPhone XS",
+                       "family":  "iPhone"
+                   },
+    "iPhone11,8":  {
+                       "name":  "iPhone XR",
+                       "family":  "iPhone"
+                   },
+    "iPhone10,3":  {
+                       "name":  "iPhone X",
+                       "family":  "iPhone"
+                   },
+    "iPhone10,6":  {
+                       "name":  "iPhone X",
+                       "family":  "iPhone"
+                   },
+    "iPhone10,2":  {
+                       "name":  "iPhone 8 Plus",
+                       "family":  "iPhone"
+                   },
+    "iPhone10,5":  {
+                       "name":  "iPhone 8 Plus",
+                       "family":  "iPhone"
+                   },
+    "iPhone10,1":  {
+                       "name":  "iPhone 8",
+                       "family":  "iPhone"
+                   },
+    "iPhone10,4":  {
+                       "name":  "iPhone 8",
+                       "family":  "iPhone"
+                   },
+    "iPhone9,2":  {
+                      "name":  "iPhone 7 Plus",
+                      "family":  "iPhone"
+                  },
+    "iPhone9,4":  {
+                      "name":  "iPhone 7 Plus",
+                      "family":  "iPhone"
+                  },
+    "iPhone9,1":  {
+                      "name":  "iPhone 7",
+                      "family":  "iPhone"
+                  },
+    "iPhone9,3":  {
+                      "name":  "iPhone 7",
+                      "family":  "iPhone"
+                  },
+    "iPhone8,4":  {
+                      "name":  "iPhone SE (gen 1)",
+                      "family":  "iPhone"
+                  },
+    "iPhone8,2":  {
+                      "name":  "iPhone 6s Plus",
+                      "family":  "iPhone"
+                  },
+    "iPhone8,1":  {
+                      "name":  "iPhone 6s",
+                      "family":  "iPhone"
+                  },
+    "iPhone7,1":  {
+                      "name":  "iPhone 6 Plus",
+                      "family":  "iPhone"
+                  },
+    "iPhone7,2":  {
+                      "name":  "iPhone 6",
+                      "family":  "iPhone"
+                  },
+    "iPhone6,1":  {
+                      "name":  "iPhone 5s",
+                      "family":  "iPhone"
+                  },
+    "iPhone6,2":  {
+                      "name":  "iPhone 5s",
+                      "family":  "iPhone"
+                  },
+    "iPhone5,3":  {
+                      "name":  "iPhone 5c",
+                      "family":  "iPhone"
+                  },
+    "iPhone5,4":  {
+                      "name":  "iPhone 5c",
+                      "family":  "iPhone"
+                  },
+    "iPhone5,1":  {
+                      "name":  "iPhone 5",
+                      "family":  "iPhone"
+                  },
+    "iPhone5,2":  {
+                      "name":  "iPhone 5",
+                      "family":  "iPhone"
+                  },
+    "iPhone4,1":  {
+                      "name":  "iPhone 4s",
+                      "family":  "iPhone"
+                  },
+    "iPhone3,1":  {
+                      "name":  "iPhone 4",
+                      "family":  "iPhone"
+                  },
+    "iPhone3,2":  {
+                      "name":  "iPhone 4",
+                      "family":  "iPhone"
+                  },
+    "iPhone3,3":  {
+                      "name":  "iPhone 4",
+                      "family":  "iPhone"
+                  },
+    "iPhone2,1":  {
+                      "name":  "iPhone 3GS",
+                      "family":  "iPhone"
+                  },
+    "iPhone1,2":  {
+                      "name":  "iPhone 3G",
+                      "family":  "iPhone"
+                  },
+    "iPhone1,1":  {
+                      "name":  "iPhone (gen 1)",
+                      "family":  "iPhone"
+                  },
+    "iPad19,1":  {
+                     "name":  "iPad mini (A20 Pro)",
+                     "family":  "iPad"
+                 },
+    "iPad19,2":  {
+                     "name":  "iPad mini (A20 Pro)",
+                     "family":  "iPad"
+                 },
+    "iPad16,8":  {
+                     "name":  "iPad Air 11\" (M4)",
+                     "family":  "iPad"
+                 },
+    "iPad16,9":  {
+                     "name":  "iPad Air 11\" (M4)",
+                     "family":  "iPad"
+                 },
+    "iPad16,10":  {
+                      "name":  "iPad Air 13\" (M4)",
+                      "family":  "iPad"
+                  },
+    "iPad16,11":  {
+                      "name":  "iPad Air 13\" (M4)",
+                      "family":  "iPad"
+                  },
+    "iPad17,1":  {
+                     "name":  "iPad Pro 11\" (M5)",
+                     "family":  "iPad"
+                 },
+    "iPad17,2":  {
+                     "name":  "iPad Pro 11\" (M5)",
+                     "family":  "iPad"
+                 },
+    "iPad17,3":  {
+                     "name":  "iPad Pro 13\" (M5)",
+                     "family":  "iPad"
+                 },
+    "iPad17,4":  {
+                     "name":  "iPad Pro 13\" (M5)",
+                     "family":  "iPad"
+                 },
+    "iPad15,3":  {
+                     "name":  "iPad Air 11\" (M3)",
+                     "family":  "iPad"
+                 },
+    "iPad15,4":  {
+                     "name":  "iPad Air 11\" (M3)",
+                     "family":  "iPad"
+                 },
+    "iPad15,5":  {
+                     "name":  "iPad Air 13\" (M3)",
+                     "family":  "iPad"
+                 },
+    "iPad15,6":  {
+                     "name":  "iPad Air 13\" (M3)",
+                     "family":  "iPad"
+                 },
+    "iPad15,7":  {
+                     "name":  "iPad (A16)",
+                     "family":  "iPad"
+                 },
+    "iPad15,8":  {
+                     "name":  "iPad (A16)",
+                     "family":  "iPad"
+                 },
+    "iPad16,1":  {
+                     "name":  "iPad mini (A17 Pro)",
+                     "family":  "iPad"
+                 },
+    "iPad16,2":  {
+                     "name":  "iPad mini (A17 Pro)",
+                     "family":  "iPad"
+                 },
+    "iPad16,3":  {
+                     "name":  "iPad Pro 11\" (M4)",
+                     "family":  "iPad"
+                 },
+    "iPad16,4":  {
+                     "name":  "iPad Pro 11\" (M4)",
+                     "family":  "iPad"
+                 },
+    "iPad16,5":  {
+                     "name":  "iPad Pro 13\" (M4)",
+                     "family":  "iPad"
+                 },
+    "iPad16,6":  {
+                     "name":  "iPad Pro 13\" (M4)",
+                     "family":  "iPad"
+                 },
+    "iPad14,8":  {
+                     "name":  "iPad Air 11\" (M2)",
+                     "family":  "iPad"
+                 },
+    "iPad14,9":  {
+                     "name":  "iPad Air 11\" (M2)",
+                     "family":  "iPad"
+                 },
+    "iPad14,10":  {
+                      "name":  "iPad Air 13\" (M2)",
+                      "family":  "iPad"
+                  },
+    "iPad14,11":  {
+                      "name":  "iPad Air 13\" (M2)",
+                      "family":  "iPad"
+                  },
+    "iPad14,5":  {
+                     "name":  "iPad Pro 12.9\" (gen 6)",
+                     "family":  "iPad"
+                 },
+    "iPad14,6":  {
+                     "name":  "iPad Pro 12.9\" (gen 6)",
+                     "family":  "iPad"
+                 },
+    "iPad14,3":  {
+                     "name":  "iPad Pro 11\" (gen 4)",
+                     "family":  "iPad"
+                 },
+    "iPad14,4":  {
+                     "name":  "iPad Pro 11\" (gen 4)",
+                     "family":  "iPad"
+                 },
+    "iPad13,18":  {
+                      "name":  "iPad (gen 10)",
+                      "family":  "iPad"
+                  },
+    "iPad13,19":  {
+                      "name":  "iPad (gen 10)",
+                      "family":  "iPad"
+                  },
+    "iPad13,16":  {
+                      "name":  "iPad Air (gen 5)",
+                      "family":  "iPad"
+                  },
+    "iPad13,17":  {
+                      "name":  "iPad Air (gen 5)",
+                      "family":  "iPad"
+                  },
+    "iPad12,1":  {
+                     "name":  "iPad (gen 9)",
+                     "family":  "iPad"
+                 },
+    "iPad12,2":  {
+                     "name":  "iPad (gen 9)",
+                     "family":  "iPad"
+                 },
+    "iPad14,1":  {
+                     "name":  "iPad mini (gen 6)",
+                     "family":  "iPad"
+                 },
+    "iPad14,2":  {
+                     "name":  "iPad mini (gen 6)",
+                     "family":  "iPad"
+                 },
+    "iPad13,8":  {
+                     "name":  "iPad Pro 12.9\" (gen 5)",
+                     "family":  "iPad"
+                 },
+    "iPad13,9":  {
+                     "name":  "iPad Pro 12.9\" (gen 5)",
+                     "family":  "iPad"
+                 },
+    "iPad13,10":  {
+                      "name":  "iPad Pro 12.9\" (gen 5)",
+                      "family":  "iPad"
+                  },
+    "iPad13,11":  {
+                      "name":  "iPad Pro 12.9\" (gen 5)",
+                      "family":  "iPad"
+                  },
+    "iPad13,4":  {
+                     "name":  "iPad Pro 11\" (gen 3)",
+                     "family":  "iPad"
+                 },
+    "iPad13,5":  {
+                     "name":  "iPad Pro 11\" (gen 3)",
+                     "family":  "iPad"
+                 },
+    "iPad13,6":  {
+                     "name":  "iPad Pro 11\" (gen 3)",
+                     "family":  "iPad"
+                 },
+    "iPad13,7":  {
+                     "name":  "iPad Pro 11\" (gen 3)",
+                     "family":  "iPad"
+                 },
+    "iPad13,1":  {
+                     "name":  "iPad Air (gen 4)",
+                     "family":  "iPad"
+                 },
+    "iPad13,2":  {
+                     "name":  "iPad Air (gen 4)",
+                     "family":  "iPad"
+                 },
+    "iPad11,6":  {
+                     "name":  "iPad (gen 8)",
+                     "family":  "iPad"
+                 },
+    "iPad11,7":  {
+                     "name":  "iPad (gen 8)",
+                     "family":  "iPad"
+                 },
+    "iPad8,11":  {
+                     "name":  "iPad Pro 12.9\" (gen 4)",
+                     "family":  "iPad"
+                 },
+    "iPad8,12":  {
+                     "name":  "iPad Pro 12.9\" (gen 4)",
+                     "family":  "iPad"
+                 },
+    "iPad8,9":  {
+                    "name":  "iPad Pro 11\" (gen 2)",
+                    "family":  "iPad"
+                },
+    "iPad8,10":  {
+                     "name":  "iPad Pro 11\" (gen 2)",
+                     "family":  "iPad"
+                 },
+    "iPad7,11":  {
+                     "name":  "iPad (gen 7)",
+                     "family":  "iPad"
+                 },
+    "iPad7,12":  {
+                     "name":  "iPad (gen 7)",
+                     "family":  "iPad"
+                 },
+    "iPad11,3":  {
+                     "name":  "iPad Air 10.5\"",
+                     "family":  "iPad"
+                 },
+    "iPad11,4":  {
+                     "name":  "iPad Air 10.5\"",
+                     "family":  "iPad"
+                 },
+    "iPad11,1":  {
+                     "name":  "iPad mini (gen 5)",
+                     "family":  "iPad"
+                 },
+    "iPad11,2":  {
+                     "name":  "iPad mini (gen 5)",
+                     "family":  "iPad"
+                 },
+    "iPad8,5":  {
+                    "name":  "iPad Pro 12.9\" (gen 3)",
+                    "family":  "iPad"
+                },
+    "iPad8,6":  {
+                    "name":  "iPad Pro 12.9\" (gen 3)",
+                    "family":  "iPad"
+                },
+    "iPad8,7":  {
+                    "name":  "iPad Pro 12.9\" (gen 3)",
+                    "family":  "iPad"
+                },
+    "iPad8,8":  {
+                    "name":  "iPad Pro 12.9\" (gen 3)",
+                    "family":  "iPad"
+                },
+    "iPad8,1":  {
+                    "name":  "iPad Pro 11\" (gen 1)",
+                    "family":  "iPad"
+                },
+    "iPad8,2":  {
+                    "name":  "iPad Pro 11\" (gen 1)",
+                    "family":  "iPad"
+                },
+    "iPad8,3":  {
+                    "name":  "iPad Pro 11\" (gen 1)",
+                    "family":  "iPad"
+                },
+    "iPad8,4":  {
+                    "name":  "iPad Pro 11\" (gen 1)",
+                    "family":  "iPad"
+                },
+    "iPad7,5":  {
+                    "name":  "iPad (gen 6)",
+                    "family":  "iPad"
+                },
+    "iPad7,6":  {
+                    "name":  "iPad (gen 6)",
+                    "family":  "iPad"
+                },
+    "iPad7,1":  {
+                    "name":  "iPad Pro 12.9\" (gen 2)",
+                    "family":  "iPad"
+                },
+    "iPad7,2":  {
+                    "name":  "iPad Pro 12.9\" (gen 2)",
+                    "family":  "iPad"
+                },
+    "iPad7,3":  {
+                    "name":  "iPad Pro 10.5\"",
+                    "family":  "iPad"
+                },
+    "iPad7,4":  {
+                    "name":  "iPad Pro 10.5\"",
+                    "family":  "iPad"
+                },
+    "iPad6,11":  {
+                     "name":  "iPad (gen 5)",
+                     "family":  "iPad"
+                 },
+    "iPad6,12":  {
+                     "name":  "iPad (gen 5)",
+                     "family":  "iPad"
+                 },
+    "iPad6,3":  {
+                    "name":  "iPad Pro 9.7\"",
+                    "family":  "iPad"
+                },
+    "iPad6,4":  {
+                    "name":  "iPad Pro 9.7\"",
+                    "family":  "iPad"
+                },
+    "iPad6,7":  {
+                    "name":  "iPad Pro 12.9\" (gen 1)",
+                    "family":  "iPad"
+                },
+    "iPad6,8":  {
+                    "name":  "iPad Pro 12.9\" (gen 1)",
+                    "family":  "iPad"
+                },
+    "iPad5,1":  {
+                    "name":  "iPad mini 4",
+                    "family":  "iPad"
+                },
+    "iPad5,2":  {
+                    "name":  "iPad mini 4",
+                    "family":  "iPad"
+                },
+    "iPad4,7":  {
+                    "name":  "iPad mini 3",
+                    "family":  "iPad"
+                },
+    "iPad4,8":  {
+                    "name":  "iPad mini 3",
+                    "family":  "iPad"
+                },
+    "iPad4,9":  {
+                    "name":  "iPad mini 3",
+                    "family":  "iPad"
+                },
+    "iPad5,3":  {
+                    "name":  "iPad Air 2",
+                    "family":  "iPad"
+                },
+    "iPad5,4":  {
+                    "name":  "iPad Air 2",
+                    "family":  "iPad"
+                },
+    "iPad4,4":  {
+                    "name":  "iPad mini 2",
+                    "family":  "iPad"
+                },
+    "iPad4,5":  {
+                    "name":  "iPad mini 2",
+                    "family":  "iPad"
+                },
+    "iPad4,6":  {
+                    "name":  "iPad mini 2",
+                    "family":  "iPad"
+                },
+    "iPad4,1":  {
+                    "name":  "iPad Air (gen 1)",
+                    "family":  "iPad"
+                },
+    "iPad4,2":  {
+                    "name":  "iPad Air (gen 1)",
+                    "family":  "iPad"
+                },
+    "iPad4,3":  {
+                    "name":  "iPad Air (gen 1)",
+                    "family":  "iPad"
+                },
+    "iPad3,4":  {
+                    "name":  "iPad (gen 4)",
+                    "family":  "iPad"
+                },
+    "iPad3,5":  {
+                    "name":  "iPad (gen 4)",
+                    "family":  "iPad"
+                },
+    "iPad3,6":  {
+                    "name":  "iPad (gen 4)",
+                    "family":  "iPad"
+                },
+    "iPad2,5":  {
+                    "name":  "iPad mini (gen 1)",
+                    "family":  "iPad"
+                },
+    "iPad2,6":  {
+                    "name":  "iPad mini (gen 1)",
+                    "family":  "iPad"
+                },
+    "iPad2,7":  {
+                    "name":  "iPad mini (gen 1)",
+                    "family":  "iPad"
+                },
+    "iPad3,1":  {
+                    "name":  "iPad (gen 3)",
+                    "family":  "iPad"
+                },
+    "iPad3,2":  {
+                    "name":  "iPad (gen 3)",
+                    "family":  "iPad"
+                },
+    "iPad3,3":  {
+                    "name":  "iPad (gen 3)",
+                    "family":  "iPad"
+                },
+    "iPad2,1":  {
+                    "name":  "iPad 2",
+                    "family":  "iPad"
+                },
+    "iPad2,2":  {
+                    "name":  "iPad 2",
+                    "family":  "iPad"
+                },
+    "iPad2,3":  {
+                    "name":  "iPad 2",
+                    "family":  "iPad"
+                },
+    "iPad2,4":  {
+                    "name":  "iPad 2",
+                    "family":  "iPad"
+                },
+    "iPad1,1":  {
+                    "name":  "iPad (gen 1)",
+                    "family":  "iPad"
+                }
+}

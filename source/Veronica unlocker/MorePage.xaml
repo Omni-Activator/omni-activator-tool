@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="VeronicaUnlocker.MorePage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Background="Transparent"
+    Loaded="Page_Loaded"
+    Unloaded="Page_Unloaded">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollMode="Disabled">
+        <Border Padding="32,24,32,40">
+            <StackPanel MaxWidth="880" HorizontalAlignment="Stretch" Spacing="18">
+
+                <StackPanel>
+                    <TextBlock Text="More" Style="{StaticResource PageTitleStyle}" />
+                    <TextBlock Text="Device tools, system controls, diagnostics, and application options."
+                               Style="{StaticResource PageSubtitleStyle}" />
+                </StackPanel>
+
+                <InfoBar x:Name="ActionBar" IsOpen="False" IsClosable="True" />
+
+                <TextBlock Text="DEVICE MANAGEMENT" Style="{StaticResource SectionCaptionStyle}" />
+                <Border Style="{StaticResource GroupCardStyle}">
+                    <StackPanel Spacing="2">
+                        <Button Style="{StaticResource RowButtonStyle}" Click="A5A6Row_Click" x:Name="A5A6Row">
+                            <Grid ColumnSpacing="12">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <Border Style="{StaticResource IconTileStyle}">
+                                    <FontIcon Glyph="&#xE70A;" FontSize="17" />
+                                </Border>
+                                <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="1">
+                                    <TextBlock Text="A5/A6 activation" FontSize="14" FontWeight="SemiBold" />
+                                    <TextBlock Text="Media-download path for older devices." FontSize="12"
+                                               Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                                </StackPanel>
+                                <FontIcon Grid.Column="2" Glyph="&#xE76C;" FontSize="12" Opacity="0.6" />
+                            </Grid>
+                        </Button>
+                        <Border Height="1" Margin="12,0" Background="{ThemeResource DividerStrokeColorDefaultBrush}" />
+                        <Button Style="{StaticResource RowButtonStyle}" Click="RefreshRow_Click" x:Name="RefreshRow">
+                            <Grid ColumnSpacing="12">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <Border Style="{StaticResource IconTileStyle}">
+                                    <FontIcon Glyph="&#xE72C;" FontSize="17" />
+                                </Border>
+                                <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="1">
+                                    <TextBlock Text="Refresh device information" FontSize="14" FontWeight="SemiBold" />
+                                    <TextBlock Text="Re-read the connected device over USB." FontSize="12"
+                                               Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                                </StackPanel>
+                                <FontIcon Grid.Column="2" Glyph="&#xE76C;" FontSize="12" Opacity="0.6" />
+                            </Grid>
+                        </Button>
+                    </StackPanel>
+                </Border>
+
+                <TextBlock Text="SYSTEM MANAGEMENT" Style="{StaticResource SectionCaptionStyle}" />
+                <Border Style="{StaticResource GroupCardStyle}">
+                    <StackPanel Spacing="2">
+                        <Button Style="{StaticResource RowButtonStyle}" Click="OtaRow_Click" x:Name="OtaRow">
+                            <Grid ColumnSpacing="12">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <Border Style="{StaticResource IconTileStyle}">
+                                    <FontIcon Glyph="&#xE895;" FontSize="17" />
+                                </Border>
+                                <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="1">
+                                    <TextBlock Text="Block iOS OTA updates" FontSize="14" FontWeight="SemiBold" />
+                                    <TextBlock Text="Review compatibility and apply a reversible local block." FontSize="12"
+                                               Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                                </StackPanel>
+                                <FontIcon Grid.Column="2" Glyph="&#xE76C;" FontSize="12" Opacity="0.6" />
+                            </Grid>
+                        </Button>
+                        <Border Height="1" Margin="12,0" Background="{ThemeResource DividerStrokeColorDefaultBrush}" />
+                        <Grid Padding="12,10" ColumnSpacing="12">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <Border Style="{StaticResource IconTileStyle}">
+                                <FontIcon Glyph="&#xE72E;" FontSize="17" />
+                            </Border>
+                            <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="1">
+                                <TextBlock Text="Managed-device status" FontSize="14" FontWeight="SemiBold" />
+                                <TextBlock Text="Supervision and MDM enrollment reported by the device." FontSize="12"
+                                           Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                            </StackPanel>
+                            <Border x:Name="SupervisionPill" Grid.Column="2" Style="{StaticResource PillStyle}" Margin="8,0,0,0">
+                                <TextBlock x:Name="SupervisionText" FontSize="11" Text="Supervision —" />
+                            </Border>
+                            <Border x:Name="MdmPill" Grid.Column="3" Style="{StaticResource PillStyle}" Margin="8,0,0,0">
+                                <TextBlock x:Name="MdmText" FontSize="11" Text="MDM —" />
+                            </Border>
+                        </Grid>
+                    </StackPanel>
+                </Border>
+
+                <TextBlock Text="ADVANCED TOOLS" Style="{StaticResource SectionCaptionStyle}" />
+                <Border Style="{StaticResource GroupCardStyle}">
+                    <StackPanel Spacing="2">
+                        <Button Style="{StaticResource RowButtonStyle}" Click="CopyDiagnosticsRow_Click">
+                            <Grid ColumnSpacing="12">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <Border Style="{StaticResource IconTileStyle}">
+                                    <FontIcon Glyph="&#xE8C8;" FontSize="17" />
+                                </Border>
+                                <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="1">
+                                    <TextBlock Text="Copy diagnostics" FontSize="14" FontWeight="SemiBold" />
+                                    <TextBlock Text="Copy device details and recent log entries." FontSize="12"
+                                               Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                                </StackPanel>
+                                <FontIcon Grid.Column="2" Glyph="&#xE76C;" FontSize="12" Opacity="0.6" />
+                            </Grid>
+                        </Button>
+                        <Border Height="1" Margin="12,0" Background="{ThemeResource DividerStrokeColorDefaultBrush}" />
+                        <Button Style="{StaticResource RowButtonStyle}" Click="OpenLogsRow_Click">
+                            <Grid ColumnSpacing="12">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <Border Style="{StaticResource IconTileStyle}">
+                                    <FontIcon Glyph="&#xE8B7;" FontSize="17" />
+                                </Border>
+                                <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="1">
+                                    <TextBlock Text="Open logs folder" FontSize="14" FontWeight="SemiBold" />
+                                    <TextBlock Text="Open device-detection and sequence logs." FontSize="12"
+                                               Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                                </StackPanel>
+                                <FontIcon Grid.Column="2" Glyph="&#xE76C;" FontSize="12" Opacity="0.6" />
+                            </Grid>
+                        </Button>
+                        <Border Height="1" Margin="12,0" Background="{ThemeResource DividerStrokeColorDefaultBrush}" />
+                        <Button Style="{StaticResource RowButtonStyle}" Click="ResetSshRow_Click">
+                            <Grid ColumnSpacing="12">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <Border Style="{StaticResource IconTileStyle}">
+                                    <FontIcon Glyph="&#xE8D7;" FontSize="17" />
+                                </Border>
+                                <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="1">
+                                    <TextBlock Text="Reset SSH session" FontSize="14" FontWeight="SemiBold" />
+                                    <TextBlock Text="Forget the cached password for this session." FontSize="12"
+                                               Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                                </StackPanel>
+                                <FontIcon Grid.Column="2" Glyph="&#xE76C;" FontSize="12" Opacity="0.6" />
+                            </Grid>
+                        </Button>
+                    </StackPanel>
+                </Border>
+
+                <TextBlock Text="ADDITIONAL OPTIONS" Style="{StaticResource SectionCaptionStyle}" />
+                <Border Style="{StaticResource GroupCardStyle}">
+                    <StackPanel Spacing="2">
+                        <Grid Padding="12,10" ColumnSpacing="12">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <Border Style="{StaticResource IconTileStyle}">
+                                <FontIcon Glyph="&#xE790;" FontSize="17" />
+                            </Border>
+                            <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="1">
+                                <TextBlock Text="Appearance" FontSize="14" FontWeight="SemiBold" />
+                                <TextBlock Text="Use the system theme or choose light / dark." FontSize="12"
+                                           Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                            </StackPanel>
+                            <ComboBox x:Name="ThemeComboBox" Grid.Column="2" Width="132" VerticalAlignment="Center"
+                                      SelectionChanged="ThemeComboBox_SelectionChanged">
+                                <ComboBoxItem Content="System" Tag="System" />
+                                <ComboBoxItem Content="Light" Tag="Light" />
+                                <ComboBoxItem Content="Dark" Tag="Dark" />
+                            </ComboBox>
+                        </Grid>
+                        <Border Height="1" Margin="12,0" Background="{ThemeResource DividerStrokeColorDefaultBrush}" />
+                        <Button Style="{StaticResource RowButtonStyle}" Click="AboutRow_Click">
+                            <Grid ColumnSpacing="12">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <Border Style="{StaticResource IconTileStyle}">
+                                    <FontIcon Glyph="&#xE946;" FontSize="17" />
+                                </Border>
+                                <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="1">
+                                    <TextBlock Text="About OmniActivator" FontSize="14" FontWeight="SemiBold" />
+                                    <TextBlock x:Name="VersionText" Text="Version" FontSize="12"
+                                               Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                                </StackPanel>
+                                <FontIcon Grid.Column="2" Glyph="&#xE76C;" FontSize="12" Opacity="0.6" />
+                            </Grid>
+                        </Button>
+                    </StackPanel>
+                </Border>
+
+            </StackPanel>
+        </Border>
+    </ScrollViewer>
+</Page>

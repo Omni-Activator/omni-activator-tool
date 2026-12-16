@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="VeronicaUnlocker.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Grid x:Name="RootGrid" Background="Transparent">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="48" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Grid x:Name="AppTitleBar" Background="Transparent" Height="48">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition x:Name="LeftPaddingColumn" Width="0" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition x:Name="RightPaddingColumn" Width="0" />
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+                <Border Width="24" Height="24" CornerRadius="6" Background="#141418">
+                    <Image Source="ms-appx:///Assets/logo.jpg" Stretch="UniformToFill" />
+                </Border>
+                <TextBlock Text="OmniActivator" FontSize="12" FontWeight="SemiBold" VerticalAlignment="Center" />
+                <Border Style="{StaticResource PillStyle}" Background="{ThemeResource SubtleFillColorSecondaryBrush}" Padding="7,2">
+                    <TextBlock x:Name="VersionBadgeText" Text="v2.0.0" FontSize="10" Opacity="0.65" />
+                </Border>
+            </StackPanel>
+        </Grid>
+
+        <NavigationView x:Name="NavView"
+                        Grid.Row="1"
+                        Background="Transparent"
+                        IsTitleBarAutoPaddingEnabled="False"
+                        IsBackButtonVisible="Collapsed"
+                        IsSettingsVisible="False"
+                        PaneDisplayMode="Left"
+                        OpenPaneLength="236"
+                        CompactPaneLength="48"
+                        IsPaneToggleButtonVisible="True"
+                        PaneTitle=""
+                        SelectionChanged="NavView_SelectionChanged"
+                        BackRequested="NavView_BackRequested">
+            <NavigationView.MenuItems>
+                <NavigationViewItem x:Name="DashboardItem" Content="Dashboard" Tag="dashboard" Icon="Home" />
+                <NavigationViewItem x:Name="OtaItem" Content="Software Updates" Tag="ota" Icon="Sync" />
+                <NavigationViewItem x:Name="MoreItem" Content="More" Tag="more" Icon="More" />
+            </NavigationView.MenuItems>
+            <Frame x:Name="ContentFrame" IsNavigationStackEnabled="False" />
+        </NavigationView>
+    </Grid>
+</Window>
