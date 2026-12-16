@@ -1,8 +1,6 @@
 <div align="center">
 
-<picture>
-  <img src="assets/omniactivator-banner.webp" alt="OmniActivator banner" width="100%">
-</picture>
+<img src="source/Veronica%20unlocker/Assets/banner.jpg" alt="OmniActivator banner" width="100%">
 
 # OmniActivator
 
